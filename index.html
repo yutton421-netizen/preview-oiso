@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>民泊オイソ｜飯山のゲストハウス</title>
+<meta name="description" content="民泊オイソは、長野県飯山市の町なか、韓国料理店の2階にある小さなゲストハウスです。客室は和室とベッドルーム。無料Wi-Fi・無料駐車場があり、車での旅にも便利です。ご予約・料金のお問い合わせは、お電話（070-1571-8672）で承ります。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="民泊オイソ｜飯山のゲストハウス">
+<meta property="og:description" content="飯山の夜は、韓国料理店の2階にある。長野県飯山市の小さなゲストハウス、民泊オイソ。ご予約・お問い合わせはお電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1646378201666-75305246fbab?rect=0,180,3080,1925&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<meta name="theme-color" content="#1B2731">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231B2731'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23EFF3F5' font-family='serif'%3E%E3%82%AA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "民泊オイソ",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "長野県",
+    "addressLocality": "飯山市",
+    "streetAddress": "飯山1173-2"
+  },
+  "telephone": "070-1571-8672"
+}
+</script>
+<script>
+document.documentElement.classList.add('js');
+/* 写真が読み込めないときは、代わりの写真に1度だけ差し替える */
+function swapPhoto(img) {
+  img.onerror = null;
+  if (img.parentNode.tagName === 'PICTURE') {
+    img.parentNode.querySelectorAll('source').forEach(function (source) { source.remove(); });
+  }
+  img.removeAttribute('srcset');
+  img.src = img.dataset.fallback;
+}
+</script>
+<style>
+:root {
+  /* 色：墨藍・雪・灯り（灯りは電話ボタンだけに使う） */
+  --ink: #1B2731;
+  --ink-soft: #4A5964;
+  --ink-line: rgba(27, 39, 49, .22);
+  --snow: #EFF3F5;
+  --snow-soft: #BCC8D0;
+  --snow-line: rgba(239, 243, 245, .26);
+  --light: #EBB24C;
+  --light-hover: #F4C56C;
+  /* 書体 */
+  --font-head: "Kaisei Decol", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字サイズ（スマホ） */
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-h2: 26px;
+  --fs-h3: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白・角丸 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo-tone: saturate(.8) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px;
+    --fs-l: 40px;
+    --fs-h2: 32px;
+    --fs-h3: 24px;
+    --pad: 40px;
+    --section: 120px;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--snow);
+  color: var(--ink);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  line-break: strict;
+  overflow-wrap: anywhere;
+  word-break: auto-phrase;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ol, dl, dd, figure { margin: 0; padding: 0; }
+ol { list-style: none; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.4; letter-spacing: .08em; }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+img { display: block; width: 100%; height: auto; object-fit: cover; background: #62717C; filter: var(--photo-tone); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.container { width: 100%; max-width: calc(1100px + var(--pad) * 2); margin: 0 auto; padding: 0 var(--pad); }
+.section { padding: var(--section) 0; }
+.section-dark { background: var(--ink); color: var(--snow); }
+.phrase { display: inline-block; }
+.sub-label { font-family: var(--font-head); font-weight: 500; font-size: 14px; letter-spacing: .08em; line-height: 1.4; color: var(--ink-soft); margin-bottom: 16px; }
+.section-dark .sub-label, .stay .sub-label { color: var(--snow-soft); }
+.note { font-size: var(--fs-note); line-height: 1.6; }
+
+/* 電話ボタン */
+.call-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: 64px; padding: 12px 32px;
+  background: var(--light); color: var(--ink);
+  border-radius: var(--radius);
+  font-weight: 500; font-size: 17px; line-height: 1.4; letter-spacing: .04em;
+  text-decoration: none; transition: background-color .2s;
+}
+.call-button:hover { background: var(--light-hover); }
+.call-button svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+.tel-link { font-family: var(--font-head); font-weight: 700; letter-spacing: .04em; text-decoration-thickness: 1px; text-underline-offset: 6px; white-space: nowrap; }
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--snow); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; padding: 0 var(--pad); }
+.header-name { font-family: var(--font-head); font-weight: 700; font-size: 16px; letter-spacing: .16em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+
+/* ファーストビュー */
+.hero { position: relative; display: flex; min-height: 600px; height: 100vh; height: 100svh; overflow: hidden; background: var(--ink); color: var(--snow); }
+.hero-photo, .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-photo img { object-position: 50% 40%; transform-origin: 60% 60%; animation: slow-zoom 20s ease-out forwards; }
+.hero-photo::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(18, 27, 35, .94) 0%, rgba(18, 27, 35, .74) 38%, rgba(18, 27, 35, 0) 72%),
+    linear-gradient(to left, rgba(18, 27, 35, .5), rgba(18, 27, 35, 0) 46%),
+    rgba(22, 34, 45, .36);
+}
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+.hero-name {
+  position: absolute; z-index: 1; top: 80px; right: calc(var(--pad) - 6px);
+  writing-mode: vertical-rl; white-space: nowrap;
+  font-size: clamp(48px, min(17.5vw, 8.6svh), 76px); line-height: 1; letter-spacing: .06em;
+}
+.hero-copy { position: relative; z-index: 1; align-self: flex-end; width: 100%; padding: 0 var(--pad) calc(32px + env(safe-area-inset-bottom)); }
+.hero-catch { font-family: var(--font-head); font-weight: 700; font-size: clamp(22px, 7vw, 45px); line-height: 1.4; letter-spacing: .02em; }
+.hero-catch span { display: block; white-space: nowrap; }
+.hero-sub { margin-top: 16px; }
+.hero-sub span { display: block; }
+.hero-copy .call-button { width: 100%; margin-top: 24px; padding-inline: 16px; }
+
+/* 選ばれる理由：2階へ上がる階段のように並べる */
+.reason-steps { margin-top: 56px; display: grid; gap: 64px; }
+.reason-step:nth-child(2) { margin-left: 24px; }
+.reason-step:nth-child(3) { margin-left: 48px; }
+.reason-step figure { margin-right: calc(var(--pad) * -1); }
+.reason-step img { aspect-ratio: 3 / 2; }
+.reason-head { display: flex; align-items: baseline; gap: 16px; margin-top: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--ink-line); }
+.reason-number { flex: none; white-space: nowrap; font-family: var(--font-head); font-weight: 500; font-size: 16px; color: var(--ink-soft); }
+.reason-step p { margin-top: 16px; }
+
+/* 宿の紹介 */
+.stay { position: relative; background: var(--ink); color: var(--snow); }
+.stay-photo img { height: 78svh; min-height: 520px; object-position: 38% 50%; }
+.stay-photo { position: relative; }
+.stay-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--ink) 0%, rgba(27, 39, 49, 0) 40%), linear-gradient(to left, rgba(18, 27, 35, .72), rgba(18, 27, 35, .12) 70%); }
+.stay-title { position: absolute; z-index: 1; top: 56px; right: var(--pad); writing-mode: vertical-rl; font-size: var(--fs-l); line-height: 1.7; letter-spacing: .1em; }
+.stay-title span { display: block; white-space: nowrap; }
+.stay-body { padding-top: 24px; padding-bottom: var(--section); }
+.stay-body .note { margin-top: 24px; color: var(--snow-soft); }
+
+/* 宿泊案内 */
+.guide-grid { display: grid; gap: 40px; }
+.guide-photo { margin: 0 calc(var(--pad) * -1); }
+.guide-photo img { aspect-ratio: 4 / 3; }
+.guide-list { margin-top: 32px; border-top: 1px solid var(--ink-line); }
+.guide-list div { display: grid; grid-template-columns: 7em 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--ink-line); }
+.guide-list dt { color: var(--ink-soft); }
+.guide-list dd { font-weight: 500; }
+.guide-call { margin-top: 32px; }
+.guide-call .tel-link { display: inline-flex; align-items: center; min-height: 48px; font-size: var(--fs-h2); }
+
+/* アクセス */
+.access-grid { display: grid; gap: 40px; }
+.access-list { margin-top: 32px; border-top: 1px solid var(--snow-line); }
+.access-list div { padding: 16px 0; border-bottom: 1px solid var(--snow-line); }
+.access-list dt { font-size: 14px; color: var(--snow-soft); }
+.access-list .tel-link { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--fs-h3); }
+.map-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.map { margin: 0 calc(var(--pad) * -1); }
+.map iframe { display: block; width: 100%; height: 380px; border: 0; background: #33434F; filter: saturate(.6); }
+
+/* よくある質問 */
+.faq-list { margin-top: 40px; border-top: 1px solid var(--ink-line); }
+.faq-item { border-bottom: 1px solid var(--ink-line); }
+.faq-item h3 { font-size: 18px; letter-spacing: .04em; }
+.faq-question { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; margin-right: 4px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1.5px; background: currentColor; transition: transform .25s; }
+.faq-mark::after { transform: rotate(90deg); }
+.faq-question[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer { padding: 0 40px 24px 0; }
+
+/* 最終案内 */
+.closing-catch { font-family: var(--font-head); font-weight: 700; font-size: clamp(22px, 7vw, 45px); line-height: 1.4; letter-spacing: .02em; }
+.closing-catch span { display: block; white-space: nowrap; }
+.closing-lead { margin-top: 24px; }
+.closing .call-button { width: 100%; min-height: 80px; margin-top: 40px; padding-inline: 16px; font-size: 18px; }
+.closing-number { margin-top: 16px; text-align: center; }
+.closing-number .tel-link { display: inline-flex; align-items: center; min-height: 48px; font-size: var(--fs-h3); }
+
+/* フッター */
+.site-footer { background: #121B23; color: var(--snow); padding: 64px 0 40px; }
+.footer-name { font-family: var(--font-head); font-weight: 700; font-size: 24px; letter-spacing: .16em; }
+.footer-info { margin-top: 16px; }
+.footer-info .tel-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 18px; }
+.footer-notes { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--snow-line); color: var(--snow-soft); }
+.footer-notes p + p { margin-top: 8px; }
+
+/* スマホ用の固定バー */
+.call-bar {
+  position: fixed; inset: auto 0 0; z-index: 10;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  height: calc(var(--bar) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+  background: var(--light); color: var(--ink);
+  font-weight: 500; font-size: 17px; letter-spacing: .08em; text-decoration: none;
+  visibility: hidden; transform: translateY(100%); transition: transform .3s ease, visibility .3s;
+}
+.call-bar:focus-visible { outline-offset: -6px; }
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar svg { width: 20px; height: 20px; fill: currentColor; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: #121B23; }
+  main { background: var(--snow); }
+}
+
+/* スクロール表示 */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: calc(var(--order, 0) * .1s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+
+/* タブレット以上 */
+@media (min-width: 768px) {
+  .header-inner { min-height: 80px; }
+  .header-name { font-size: 18px; }
+  .header-call { font-size: 16px; }
+  .hero { min-height: 640px; }
+  .hero-photo img { object-position: 40% 55%; }
+  .hero-photo::after {
+    background:
+      linear-gradient(to top, rgba(18, 27, 35, .9) 0%, rgba(18, 27, 35, .5) 40%, rgba(18, 27, 35, 0) 76%),
+      linear-gradient(to left, rgba(18, 27, 35, .62), rgba(18, 27, 35, 0) 40%),
+      rgba(22, 34, 45, .34);
+  }
+  .hero-name { top: 112px; right: 56px; font-size: clamp(56px, 9.4svh, 104px); }
+  .hero-copy { padding-bottom: 64px; }
+  .hero-catch { font-size: 45px; letter-spacing: .06em; }
+  .hero-sub { margin-top: 24px; }
+  .hero-copy .call-button, .closing .call-button { width: auto; min-width: 360px; }
+  .hero-copy .call-button { margin-top: 32px; }
+  .reason-step { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; align-items: center; }
+  .reason-step:nth-child(2) { margin-left: 40px; }
+  .reason-step:nth-child(3) { margin-left: 80px; }
+  .reason-step figure { margin-right: 0; }
+  .reason-head { margin-top: 0; }
+  .stay-photo img { height: 92svh; min-height: 640px; }
+  .stay-title { top: 96px; right: 80px; font-size: 48px; }
+  .stay-body { padding-top: 40px; }
+  .stay-text { max-width: 36em; }
+  .guide-photo, .map { margin: 0; }
+  .map iframe { height: 480px; }
+  .closing-catch { font-size: var(--fs-xl); letter-spacing: .06em; }
+  .closing-action { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; margin-top: 40px; }
+  .closing .call-button { margin-top: 0; }
+  .closing-number { margin-top: 0; text-align: left; }
+  .call-bar { display: none; }
+}
+/* PC */
+@media (min-width: 1024px) {
+  .hero-name { font-size: clamp(72px, 13.2svh, 136px); }
+  .hero-catch { font-size: var(--fs-xl); }
+  .reason-title { max-width: 660px; }
+  .reason-steps { grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: -40px; align-items: start; }
+  .reason-step { display: block; }
+  .reason-step:nth-child(1) { margin: 192px 0 0; }
+  .reason-step:nth-child(2) { margin: 96px 0 0; }
+  .reason-step:nth-child(3) { margin: 0; }
+  .reason-head { margin-top: 24px; min-height: 100px; align-items: flex-start; }
+  .reason-number { line-height: 2.1; }
+  .guide-grid { grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  .access-grid { grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: center; }
+  .faq-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; }
+  .faq-list { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="header-inner">
+    <p class="header-name">民泊オイソ</p>
+    <a class="header-call" href="tel:07015718672">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero" aria-label="民泊オイソ">
+    <picture class="hero-photo">
+      <source media="(max-width: 767px)" width="800" height="1429" srcset="https://images.unsplash.com/photo-1646378201666-75305246fbab?rect=1290,0,1270,2268&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop">
+      <img src="https://images.unsplash.com/photo-1646378201666-75305246fbab?rect=0,180,3080,1925&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="雪の降る山里の道を、ひとり歩いていく旅人。両側の屋根に厚く雪が積もっている" loading="eager" fetchpriority="high" data-fallback="https://images.unsplash.com/photo-1677283829445-02e7f2760598?rect=900,300,4860,2640&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)">
+    </picture>
+    <h1 class="hero-name">民泊オイソ</h1>
+    <div class="hero-copy">
+      <p class="hero-catch"><span>飯山の夜は、</span><span>韓国料理店の2階にある。</span></p>
+      <p class="hero-sub"><span>長野県飯山市の民泊オイソ。</span><span>和室とベッドルームのある、小さなゲストハウスです。</span></p>
+      <a class="call-button" href="tel:07015718672">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>
+        電話で予約・問い合わせる
+      </a>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section reasons" aria-labelledby="reasons-title">
+    <div class="container">
+      <div class="reason-title reveal">
+        <p class="sub-label" lang="en">Reason</p>
+        <h2 id="reasons-title"><span class="phrase">韓国料理店の上に、</span><span class="phrase">眠る場所がある。</span></h2>
+      </div>
+      <ol class="reason-steps">
+        <li class="reason-step reveal" style="--order:0">
+          <figure><img src="https://images.unsplash.com/photo-1698239307081-375b3f3da4c0?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1698239307081-375b3f3da4c0?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1698239307081-375b3f3da4c0?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 1024px) 340px, (min-width: 768px) 50vw, 100vw" width="1200" height="800" alt="障子に挟まれた畳の廊下を、天井の灯りがやわらかく照らしている" loading="lazy" data-fallback="https://images.unsplash.com/photo-1632790929202-a79cd10d9076?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)"></figure>
+          <div>
+            <div class="reason-head"><span class="reason-number">01</span><h3>韓国料理店の2階という、忘れない場所</h3></div>
+            <p>民泊オイソがあるのは、韓国料理店の2階。長野県飯山市の、小さなゲストハウスです。</p>
+          </div>
+        </li>
+        <li class="reason-step reveal" style="--order:1">
+          <figure><img src="https://images.unsplash.com/photo-1745813083408-efae3cd6c0f3?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1745813083408-efae3cd6c0f3?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1745813083408-efae3cd6c0f3?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 1024px) 340px, (min-width: 768px) 50vw, 100vw" width="1200" height="800" alt="畳の縁の向こうの板の間に、格子の影と日の光が落ちている" loading="lazy" data-fallback="https://images.unsplash.com/photo-1745813083465-c753b40e6bd4?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)"></figure>
+          <div>
+            <div class="reason-head"><span class="reason-number">02</span><h3>畳でも、ベッドでも、旅の夜になる</h3></div>
+            <p>客室は和室とベッドルーム。どちらに泊まるかは事前に選べません。それも旅の巡り合わせです。</p>
+          </div>
+        </li>
+        <li class="reason-step reveal" style="--order:2">
+          <figure><img src="https://images.unsplash.com/photo-1736765930035-867003181579?rect=0,1000,3600,2400&amp;q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1736765930035-867003181579?rect=0,1000,3600,2400&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1736765930035-867003181579?rect=0,1000,3600,2400&amp;q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 1024px) 340px, (min-width: 768px) 50vw, 100vw" width="1200" height="800" alt="雪をかぶった木々と山のふもとを、灯りをつけた車が走る夕暮れの道" loading="lazy" data-fallback="https://images.unsplash.com/photo-1677283829445-02e7f2760598?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)"></figure>
+          <div>
+            <div class="reason-head"><span class="reason-number">03</span><h3>車で来て、Wi-Fiにつないで、ひと息</h3></div>
+            <p>駐車場は無料、Wi-Fiも無料です。宿を運営しているのは、個人のホストです。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="stay" aria-labelledby="stay-title">
+    <div class="stay-photo">
+      <img src="https://images.unsplash.com/photo-1677283829445-02e7f2760598?rect=900,300,4860,2640&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1677283829445-02e7f2760598?rect=900,300,4860,2640&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1677283829445-02e7f2760598?rect=900,300,4860,2640&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 200vw" width="1600" height="869" alt="雪の積もった川沿いに家々が並び、その奥に山が連なる冬の町並み" loading="lazy" data-fallback="https://images.unsplash.com/photo-1736765930035-867003181579?rect=0,1000,3600,2400&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)">
+      <h2 class="stay-title" id="stay-title"><span>飯山の町なかに、</span><span>帰る灯りがある。</span></h2>
+    </div>
+    <div class="container stay-body">
+      <div class="stay-text reveal">
+        <p class="sub-label" lang="en">Stay</p>
+        <p>飯山で一日を過ごしたら、町なかの宿へ。民泊オイソは、長野県飯山市飯山にあります。個人のホストが営む、民泊のゲストハウスです。</p>
+        <p class="note">このページの写真は、旅の雰囲気を伝えるイメージです。実際の建物・客室とは異なります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section guide" aria-labelledby="guide-title">
+    <div class="container guide-grid">
+      <figure class="guide-photo reveal"><img src="https://images.unsplash.com/photo-1748525740838-ee57de5751d4?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1748525740838-ee57de5751d4?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1748525740838-ee57de5751d4?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 1024px) 550px, 100vw" width="1200" height="800" alt="木枠の窓のそばで、朝の光を受ける白い掛け布団" loading="lazy" data-fallback="https://images.unsplash.com/photo-1745813083408-efae3cd6c0f3?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" onerror="swapPhoto(this)"></figure>
+      <div class="reveal" style="--order:1">
+        <p class="sub-label" lang="en">Guide</p>
+        <h2 id="guide-title"><span class="phrase">泊まる前のことを、</span><span class="phrase">先にお伝えします。</span></h2>
+        <dl class="guide-list">
+          <div><dt>客室</dt><dd>和室・ベッドルーム</dd></div>
+          <div><dt>部屋の指定</dt><dd>事前には選べません</dd></div>
+          <div><dt>駐車場</dt><dd>無料</dd></div>
+          <div><dt>Wi-Fi</dt><dd>無料</dd></div>
+          <div><dt>料金</dt><dd>お問い合わせください</dd></div>
+        </dl>
+        <div class="guide-call">
+          <p>空室や料金は、お電話でお尋ねください。</p>
+          <a class="tel-link" href="tel:07015718672">070-1571-8672</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark access" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="reveal">
+        <p class="sub-label" lang="en">Access</p>
+        <h2 id="access-title"><span class="phrase">目印は韓国料理店。</span><span class="phrase">その2階で待っています。</span></h2>
+        <dl class="access-list">
+          <div><dt>所在地</dt><dd>長野県飯山市飯山1173-2</dd></div>
+          <div><dt>電話番号</dt><dd><a class="tel-link" href="tel:07015718672">070-1571-8672</a></dd></div>
+        </dl>
+        <a class="map-link" href="https://maps.google.com/maps?q=長野県飯山市飯山1173-2" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+      </div>
+      <div class="map reveal" style="--order:1">
+        <iframe src="https://maps.google.com/maps?q=長野県飯山市飯山1173-2&amp;output=embed" title="民泊オイソ（長野県飯山市飯山1173-2）の地図" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section faq" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="reveal">
+        <p class="sub-label" lang="en">Question</p>
+        <h2 id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になることを3つ。</span></h2>
+      </div>
+      <div class="faq-list reveal" style="--order:1">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればよいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>お電話で直接ご予約ください。空室や料金も、あわせてお尋ねいただけるためです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">部屋は選べますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>事前には選べません。和室とベッドルームがあり、部屋タイプの指定を受けていないためです。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">駐車場はありますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>あります。無料の駐車場があるので、車でお越しいただけます。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終案内 -->
+  <section class="section section-dark closing" aria-labelledby="closing-title">
+    <div class="container">
+      <div class="reveal">
+        <p class="sub-label" lang="en">Reservation</p>
+        <h2 class="closing-catch" id="closing-title"><span>飯山の夜は、</span><span>韓国料理店の2階にある。</span></h2>
+        <p class="closing-lead">泊まりたい日が決まったら、民泊オイソへお電話ください。</p>
+      </div>
+      <div class="closing-action reveal" style="--order:1">
+        <a class="call-button" href="tel:07015718672">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>
+          電話で予約・問い合わせる
+        </a>
+        <p class="closing-number"><a class="tel-link" href="tel:07015718672">070-1571-8672</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">民泊オイソ</p>
+    <div class="footer-info">
+      <p>長野県飯山市飯山1173-2</p>
+      <a class="tel-link" href="tel:07015718672">070-1571-8672</a>
+    </div>
+    <div class="footer-notes note">
+      <p>このサイトは民泊オイソの紹介ページです。</p>
+      <p>このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+    </div>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<a class="call-bar" id="call-bar" href="tel:07015718672">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg>
+  電話する
+</a>
+
+<script>
+/* よくある質問の開閉（JavaScriptが動かない環境では開いたまま） */
+document.querySelectorAll('.faq-question').forEach(function (button) {
+  var answer = document.getElementById(button.getAttribute('aria-controls'));
+  function setOpen(open) {
+    button.setAttribute('aria-expanded', String(open));
+    answer.hidden = !open;
+  }
+  setOpen(false);
+  button.addEventListener('click', function () {
+    setOpen(button.getAttribute('aria-expanded') !== 'true');
+  });
+});
+
+/* スクロール表示と固定バー */
+(function () {
+  var targets = document.querySelectorAll('.reveal');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    targets.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+  var reveal = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-shown');
+      reveal.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  targets.forEach(function (el) { reveal.observe(el); });
+
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
